@@ -1,0 +1,21 @@
+{
+"licenses " :[
+  {
+    "key": "2D396231632D33643933343531326639",
+    "date": "2026-02-16",
+    "status": "free",
+    "notes": "Equipo de soporte nivel 1"
+  },
+  {
+    "key": "323F6A756D620000001E6A756D646332",
+    "date": "2026-02-16",
+    "status": "free",
+    "notes": "Equipo de desarrollo"
+  },
+  {
+    "key": "ABCDE-77777-88888-99999",
+    "date": "2026-02-17",
+    "status": "free"
+  }
+]
+}
